@@ -25,6 +25,8 @@ One option I tried to do was implement with a google home. This was not a fruitf
 
 If I could take this project further, I would look to integrating multiple types of LED strips and led pushbuttons that I could play a light-show live to music and save it for future playback. One of my dream jobs is to be the people that design the light shows that concerts use and I am glad that this project has helped me explore lighting and sound in such a way. 
 
+![](http://www.upstageus.com/wp-content/uploads/2015/09/stage-lighting.jpg)
+
 
 
 
